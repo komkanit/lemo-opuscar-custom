@@ -1,0 +1,14 @@
+{
+  "slug": "crochet-kitchen",
+  "en": "Crochet Kitchen Stop-motion",
+  "cn": "钩针厨房定格动画",
+  "th": "ครัวไหมพรมสต็อปโมชัน",
+  "based_on": "brick-toy",
+  "borrows": [],
+  "size": "1080x1920",
+  "needs": ["image-generation"],
+  "library_version": "2ee00ad",
+  "created": "2026-11-29",
+  "line": "Amigurumi crochet food cooked by real hands on a real board, shot from above as home-made stop-motion: pieces swapped and nudged frame by frame, no text, only kitchen sounds and a small tune.",
+  "line_cn": "钩针编织的食物在真实砧板上被一双真手烹饪，俯拍的居家定格动画：逐格替换、轻推，没有文字，只有厨房声和一段小曲。"
+}

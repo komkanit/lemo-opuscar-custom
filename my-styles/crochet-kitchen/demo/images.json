@@ -1,0 +1,48 @@
+{
+ "out": "page/images",
+ "style": "Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours",
+ "images": [
+  {
+   "id": "bg-pan",
+   "aspect": "9:16",
+   "size": "1188x2112",
+   "prompt": "Straight top-down overhead photo. A white quartz kitchen counter with a light bamboo wooden cutting board running vertically through the frame. On the board, centred slightly above the middle, a round crochet frying pan made of dark charcoal-grey yarn, flat and empty inside, its crochet handle pointing to the lower right. Under the pan a crochet gas burner ring with small crochet flames in blue and orange peeking out around the pan's edge. Only the pan, handle, burner and flames are crochet; the board and counter are real. Plenty of empty board below the pan"
+  },
+  {
+   "id": "bg-plate",
+   "aspect": "9:16",
+   "size": "1188x2112",
+   "prompt": "Same white quartz counter, same bamboo cutting board, same top-down camera and the same daylight as the first image of this chat. On the board, centred slightly above the middle, a round crochet plate in pale blue yarn with a mound of crochet steamed white rice made of small off-white bobble stitches, the top of the rice slightly flattened and empty, ready for an egg. Nothing else on the board"
+  },
+  {
+   "id": "egg-raw",
+   "aspect": "1:1",
+   "prompt": "Straight top-down view of a crochet raw egg as if just cracked into a pan: a flat irregular rounded puddle of very pale glossy cream-white yarn, like uncooked egg white, with one round raised bright yellow-orange crochet yolk dome in the middle. Filling most of the frame. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background"
+  },
+  {
+   "id": "egg-fried",
+   "aspect": "1:1",
+   "prompt": "Edit the raw egg image: keep the exact same outline, size, position and camera. Turn it into a crochet fried egg: the white becomes bright opaque white yarn with a lacy, crispy golden-brown crocheted edge all around, and the yolk becomes a glossy deep orange dome. Background stays flat solid pure green (#00FF00)"
+  },
+  {
+   "id": "hand-egg",
+   "aspect": "9:16",
+   "prompt": "Straight top-down view. An adult's right hand and forearm reaching in from the bottom edge of the frame, the forearm covered by a plain oatmeal-beige knit sweater sleeve that runs straight off the bottom edge. The hand holds the crochet egg from this chat (light tan-brown yarn) between the thumb and the first two fingers, in the upper third of the frame, the egg small in the hand like a real hen's egg in an adult hand. Exactly one arm, one hand, five fingers. Realistic adult hand with warm light-tan skin, short clean nails, natural relaxed pose, natural proportions. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background"
+  },
+  {
+   "id": "hands-crack",
+   "aspect": "9:16",
+   "prompt": "Straight top-down view. Two adult hands, left and right, reaching in from the bottom edge of the frame: the same hands and the same oatmeal-beige knit sweater sleeves as the previous hand image, both forearms running straight off the bottom edge. Each hand holds one half of the cracked crochet eggshell from this chat (tan-brown outside, white inside, zigzag broken edge); the two halves are pulled apart in the upper third of the frame with a small gap between them, their open sides tilted down. Exactly two arms and two hands, five fingers each. Realistic adult hand with warm light-tan skin, short clean nails, natural relaxed pose, natural proportions. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background"
+  },
+  {
+   "id": "hand-spatula",
+   "aspect": "9:16",
+   "prompt": "Straight top-down view. The same right hand and oatmeal-beige knit sweater sleeve as the first hand image, reaching in from the bottom edge (the forearm runs straight off the bottom edge), holding the crochet spatula from this chat by the end of its brown handle; the spatula points straight up, its flat silver-grey slotted head in the upper third of the frame, empty. Exactly one arm, one hand, five fingers. Realistic adult hand with warm light-tan skin, short clean nails, natural relaxed pose, natural proportions. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background"
+  },
+  {
+   "id": "hand-spatula-egg",
+   "aspect": "9:16",
+   "prompt": "(edit of hand-spatula) Keep everything exactly the same: the hand, the sleeve, the spatula, their position and the green background. Only add the crochet fried egg from this chat (bright white with a crispy golden-brown lacy edge and a glossy orange yolk) lying flat on the spatula head, a little wider than the head."
+  }
+ ]
+}

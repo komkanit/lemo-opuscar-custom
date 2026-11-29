@@ -1,0 +1,102 @@
+{
+ "chat": "(personal ChatGPT project chat)",
+ "pending": {},
+ "images": {
+  "bg-pan": {
+   "file": "bg-pan.png",
+   "original": "src\\bg-pan.png",
+   "size": "1188x2112",
+   "original_size": "941x1672",
+   "prompt": "Generate an image: Straight top-down overhead photo. A white quartz kitchen counter with a light bamboo wooden cutting board running vertically through the frame. On the board, centred slightly above the middle, a round crochet frying pan made of dark charcoal-grey yarn, flat and empty inside, its crochet handle pointing to the lower right. Under the pan a crochet gas burner ring with small crochet flames in blue and orange peeking out around the pan's edge. Only the pan, handle, burner and flames are crochet; the board and counter are real. Plenty of empty board below the pan. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 9:16. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_bg-pan.png",
+   "sha256": "84cc9a6e031da9dc99a78265956b5e4cdb7d44ba07c8947356b42cce5d1cf135",
+   "at": "2026-11-29T20:19:55+0700",
+   "use": ""
+  },
+  "bg-plate": {
+   "file": "bg-plate.png",
+   "original": "src\\bg-plate.png",
+   "size": "1188x2112",
+   "original_size": "941x1671",
+   "prompt": "Generate an image: Same white quartz counter, same bamboo cutting board, same top-down camera and the same daylight as the first image of this chat. On the board, centred slightly above the middle, a round crochet plate in pale blue yarn with a mound of crochet steamed white rice made of small off-white bobble stitches, the top of the rice slightly flattened and empty, ready for an egg. Nothing else on the board. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 9:16. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_bg-plate.png",
+   "sha256": "c02815ee2f1b4a1ca0ee4242f8ea6a1b9906b066720442c98c412159dcee1daa",
+   "at": "2026-11-29T20:20:37+0700",
+   "use": ""
+  },
+  "egg-raw": {
+   "file": "egg-raw.png",
+   "original": "src\\egg-raw.png",
+   "size": "1254x1254",
+   "original_size": "1254x1254",
+   "prompt": "Generate an image: Straight top-down view of a crochet raw egg as if just cracked into a pan: a flat irregular rounded puddle of very pale glossy cream-white yarn, like uncooked egg white, with one round raised bright yellow-orange crochet yolk dome in the middle. Filling most of the frame. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 1:1. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_egg-raw.png",
+   "sha256": "65339a7c7ef67ff3027464417992ddb8327911015cf23522e4c706dfd24307b1",
+   "at": "2026-11-29T20:21:59+0700",
+   "use": ""
+  },
+  "egg-fried": {
+   "file": "egg-fried.png",
+   "original": "src\\egg-fried.png",
+   "size": "1254x1254",
+   "original_size": "1254x1254",
+   "prompt": "Generate an image: Edit the raw egg image: keep the exact same outline, size, position and camera. Turn it into a crochet fried egg: the white becomes bright opaque white yarn with a lacy, crispy golden-brown crocheted edge all around, and the yolk becomes a glossy deep orange dome. Background stays flat solid pure green (#00FF00). Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 1:1. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_egg-fried.png",
+   "sha256": "921e6c842ad058963c9454c34a18577b9a767e742e45478cc7bd11eb558133f2",
+   "at": "2026-11-29T20:22:55+0700",
+   "use": ""
+  },
+  "hand-egg": {
+   "file": "hand-egg.png",
+   "original": "src\\hand-egg.png",
+   "size": "941x1672",
+   "original_size": "941x1672",
+   "prompt": "Generate an image: Straight top-down view. An adult's right hand and forearm reaching in from the bottom edge of the frame, the forearm covered by a plain oatmeal-beige knit sweater sleeve that runs straight off the bottom edge. The hand holds the crochet egg from this chat (light tan-brown yarn) between the thumb and the first two fingers, in the upper third of the frame, the egg small in the hand like a real hen's egg in an adult hand. Exactly one arm, one hand, five fingers. Realistic adult hand with warm light-tan skin, short clean nails, natural relaxed pose, natural proportions. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 9:16. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_hand-egg.png",
+   "sha256": "959a2670499c4ede4fc0851154d7d91e8889047cf28cfd5e0bf410770ac9aa37",
+   "at": "2026-11-29T20:36:53+0700",
+   "use": ""
+  },
+  "hands-crack": {
+   "file": "hands-crack.png",
+   "original": "src\\hands-crack.png",
+   "size": "941x1672",
+   "original_size": "941x1672",
+   "prompt": "Generate an image: Straight top-down view. Two adult hands, left and right, reaching in from the bottom edge of the frame: the same hands and the same oatmeal-beige knit sweater sleeves as the previous hand image, both forearms running straight off the bottom edge. Each hand holds one half of the cracked crochet eggshell from this chat (tan-brown outside, white inside, zigzag broken edge); the two halves are pulled apart in the upper third of the frame with a small gap between them, their open sides tilted down. Exactly two arms and two hands, five fingers each. Realistic adult hand with warm light-tan skin, short clean nails, natural relaxed pose, natural proportions. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 9:16. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_hands-crack.png",
+   "sha256": "dea70652fcc112f26dcf6f5058fd65755dbaf40ccaa016e2b2d5abdd68c5ae1a",
+   "at": "2026-11-29T20:37:30+0700",
+   "use": ""
+  },
+  "hand-spatula": {
+   "file": "hand-spatula.png",
+   "original": "src\\hand-spatula.png",
+   "size": "941x1672",
+   "original_size": "941x1672",
+   "prompt": "Generate an image: Straight top-down view. The same right hand and oatmeal-beige knit sweater sleeve as the first hand image, reaching in from the bottom edge (the forearm runs straight off the bottom edge), holding the crochet spatula from this chat by the end of its brown handle; the spatula points straight up, its flat silver-grey slotted head in the upper third of the frame, empty. Exactly one arm, one hand, five fingers. Realistic adult hand with warm light-tan skin, short clean nails, natural relaxed pose, natural proportions. Background: flat solid pure green (#00FF00), completely empty, no shadow on the background. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 9:16. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_hand-spatula.png",
+   "sha256": "5cb971f534e6893992c37a76c92a3f00621b9f51f2877d2cde02abbdec0e9f53",
+   "at": "2026-11-29T20:37:52+0700",
+   "use": ""
+  },
+  "hand-spatula-egg": {
+   "file": "hand-spatula-egg.png",
+   "original": "src\\hand-spatula-egg.png",
+   "size": "941x1672",
+   "original_size": "941x1672",
+   "prompt": "Generate an image: (edit of hand-spatula) Keep everything exactly the same: the hand, the sleeve, the spatula, their position and the green background. Only add the crochet fried egg from this chat (bright white with a crispy golden-brown lacy edge and a glossy orange yolk) lying flat on the spatula head, a little wider than the head. Handmade amigurumi crochet made of matte cotton yarn, every single-crochet stitch clearly visible, neat and cute, real macro product photograph, soft bright daylight from the upper left, true natural colours. aspect ratio 9:16. no text, letters or watermark in the image.",
+   "chat": "(personal ChatGPT project chat)",
+   "downloaded_as": "crochet_hand-spatula-egg.png",
+   "sha256": "b6ddf8d0689e27485c58ef426e7b06ca528fc45d61d894a6bd422a5f6bc0e391",
+   "at": "2026-11-29T20:38:32+0700",
+   "use": ""
+  }
+ }
+}

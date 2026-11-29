@@ -1,0 +1,8 @@
+ไข่ดาวไหมพรม · Crochet Fried Egg (demo of Crochet Kitchen Stop-motion)
+
+Images: bg-pan, bg-plate, egg-raw, egg-fried (an edit of egg-raw), hand-egg, hands-crack, hand-spatula,
+hand-spatula-egg (an edit of hand-spatula). Generated with ChatGPT image generation (OpenAI) for this film;
+prompts in images.json and page/images/images.log.json. Plates re-saved as JPEG; pieces keyed from green by tools/key.py.
+Sound: foley synthesised in code (numpy/scipy, helpers from the library's core/audio/sfx.py);
+music: physically modelled kalimba and nylon guitar (core/audio/pluck.py), original.
+tools/key.py comes from the user's own style Faded Thai Ghost Film; core/ code is from Lemo-Opuscar (MIT licence).
