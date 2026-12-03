@@ -24,6 +24,22 @@ Not a 3D render (no CG yarn, no smooth simulation), not a cartoon (no faces on f
 - **Hand poses**: one image per pose, **the prop already in the hand** (holding the egg, cracking it, holding the spatula), arm and sleeve running off the bottom edge. Never composite a hand onto a separate prop: the grip never reads.
 - **Matching states**: the next state of a piece is an **edit** of the previous image (ChatGPT's own "Edit generated image": "keep the exact outline, size, position…") so the outlines line up when they are swapped. Same for a hand pose that changes only what it holds.
 - **Shadows** are drawn in code (canvas shadow) from the plates' light, upper left: tight and dark for a piece on the board, longer and softer the higher it is (hands about 0.55 of the way up).
+- **Hands must sit on the surface, never float** (rule; the user's note: hands looked "ลอยๆ"):
+  - *Stitch scale*: size each hand image so the yarn of the prop it holds has about the same stitch size as the plate it touches. A macro close-up therefore needs big hands (≈0.95–1.0 world px per hand-image px on a 1188×2112 close plate, against ≈0.55 on a wide one).
+  - *Contact*: while a hand presses (wiping, scrubbing, placing), drop its drop shadow to almost nothing (height ≈0.03) and draw a tight dark pool under the footprint of the cloth / brush / piece, pushed 14–20 world px away from the light (lower right), alpha ≈0.4–0.5, soft edge from 0.78 to 1.07 of the footprint radius. Keep its per-step nudge small (≈0.7 px) while it presses.
+  - *Grade*: draw every hand through `ctx.filter = 'brightness(0.93) contrast(0.94) saturate(0.88) sepia(0.07)'` so it takes the plate's softer, warmer light.
+  - *In the air in front of an eye-level room*: no cast shadow (it would land on things far behind it).
+
+  ```js
+  function contact(x, y, rx, ry, rot, a = .45) {      // world coords, footprint radii
+    ctx.save();
+    ctx.translate(OX + (x + 14) * Z, OY + (y + 20) * Z); ctx.rotate(rot); ctx.scale(1, ry / rx);
+    const g = ctx.createRadialGradient(0, 0, rx * Z * .78, 0, 0, rx * Z * 1.07);
+    g.addColorStop(0, `rgba(40,30,20,${a})`); g.addColorStop(1, 'rgba(40,30,20,0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, rx * Z * 1.07, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+  ```
 - **The sleeve runs off frame**: the bottom rows of a hand image are stretched downward past the frame edge (`put(…, { ext })` in `demo/page/film.js`), so an arm is never cut by its image edge.
 - **Two hands in one image** may be split down the middle of the image and moved apart separately (the crack).
 
@@ -92,7 +108,8 @@ Kitchen foley, made in code and placed on the frame it belongs to (`window.EV` �
 - **The prop in the hand never matches the prop on the board exactly.** Keep hand frames short and moving; for the most exact match, make the hand pose an edit of the piece's own image.
 - **Image edges**: an arm or sleeve cut by its image edge, or a hand image too narrow for the frame (a two-hand image's sides must lie off screen). Stretch the bottom rows; scale so the sides fall outside.
 - **Layer order**: a utensil sliding under food must be drawn below it; when it leaves after putting food down, again below.
-- **Scale**: crochet cookware is toy-sized, hands are life-sized; keep one world scale per film (all hand images share it) or the hands change size between poses.
+- **Scale**: crochet cookware is toy-sized, hands are life-sized; keep one world scale per location (all hand images share it) or the hands change size between poses. A new, closer location needs a bigger hand scale (match the stitches, §2).
+- **Floating hands**: a hand too small for the plate's stitches, an offset drop shadow while it should be pressing, or a hand brighter and crisper than the room reads as pasted on. Fix all three (§2, *Hands must sit on the surface*).
 - **Unreadable food**: wrong colours or loose pieces (see the brick-food lesson): one solid piece in true colours.
 - **Mix loudness**: short hard transients (pops, taps) keep loudnorm below target; limit before muxing.
 - **Don't add what isn't crochet**: no smoke, steam, bubbles, sparkles, text. If the story needs heat, the sound carries it.

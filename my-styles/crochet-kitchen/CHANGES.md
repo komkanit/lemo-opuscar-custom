@@ -13,3 +13,4 @@ Made from a blank page. "Base" is the technique base, Brick Toy (`brick-toy`), o
 | §6 Camera | macro angles, moving camera | straight top-down, locked, slow push, hard cuts | overhead cooking Shorts grammar |
 | §7 Sound | brick foley, score | kitchen foley + sleeve rustle, small kalimba / nylon-guitar tune, no voice | food-ASMR; no voice was asked for |
 | — size / needs | 1920×1080, no image generator | 1080×1920, needs an image generator (ChatGPT through Chrome) | vertical Shorts; the pictures come from ChatGPT |
+| §2 / §9 Grounded hands (2026-11-30) | — | hands sized to the plate's stitch scale, a contact pool under what presses, hands graded to the plate, no cast shadow for a hand in the air at eye level | the user: the hands in the bathroom test looked floating ("มันดูลอยๆ") |
