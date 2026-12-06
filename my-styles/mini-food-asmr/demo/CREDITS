@@ -1,0 +1,9 @@
+ข้าวเหนียวมะม่วงจิ๋ว · Mini Mango Sticky Rice (demo of Mini Food ASMR)
+
+First frames (stills/): a_rice, b_mango, c_plate, d_cream, generated with ChatGPT image generation (OpenAI)
+for this film; prompts in images.json.
+Moving shots (flow/): Google Flow, Veo 3.1 - Lite, Frames mode with the stills above as start frames, 720p;
+prompts in flow/prompts.txt.
+Sounds (sfx/): ElevenLabs Sound Effects, generated for this film with the user's own key (tools/sfx_eleven.py,
+prompts in sfx/prompts.json). No music.
+tools/ code written for the user's films; core/ code (core/audio/sfx.py) is from Lemo-Opuscar (MIT licence).

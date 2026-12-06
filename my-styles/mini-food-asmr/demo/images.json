@@ -1,0 +1,34 @@
+{
+ "out": "images",
+ "style": "Photorealistic miniature food macro photograph, a frame from a satisfying miniature-cooking ASMR video. A real adult woman's hand with a soft natural nude manicure works with tiny miniature tools; her fingertips look big next to the tiny dishes, which shows the miniature scale. Camera: extreme macro lens about 25 degrees above the top of a small round white marble café table with a dark carved wooden edge, locked off, the main dish centred in the lower half of the frame, the far edge of the table in the top quarter, very shallow depth of field. Setting: an old-style Thai-Chinese coffee shop (a traditional kopi tiam), seen only as a soft warm out-of-focus background: dark aged teak plank walls with old framed black-and-white family photos, a glass-fronted wooden cabinet with stacked enamel tiffin carriers, a red paper lantern, an old wooden ceiling fan, another marble table with wooden stools, an open shopfront letting in daylight. Light: soft warm daylight from the open shopfront behind-left, gentle soft shadows, low contrast, warm nostalgic white balance. Props: tiny blue-and-white Chinese porcelain with a dragon pattern, white enamelware with a thin blue rim, old brass spoons. Food: the sticky rice grains are large, plump, glossy and translucent pearly white, each grain clearly visible (real-size grains, so they look big in the miniature); the mango is ripe, glossy, juicy, deep golden yellow. Tack-sharp focus on the food, ultra-detailed, mouth-watering, clean commercial food photography quality. Palette: white marble, warm teak brown, touches of porcelain blue and lantern red far behind; the golden mango yellow the strongest colour. No text, no letters, no logos, no labels, no signs, no shop names. Tall vertical 9:16 image",
+ "images": [
+  {
+   "id": "a_rice",
+   "aspect": "9:16",
+   "size": "1080x1920",
+   "use": "clip A first frame: coconut milk poured on the rice, then folded",
+   "prompt": "A tiny blue-and-white Chinese porcelain bowl with a dragon pattern filled with freshly steamed glossy sticky rice and a little steam rising, only rice in the bowl, no mango, no banana leaf; her hand tips a tiny white enamel jug with a thin blue rim and the first smooth stream of creamy coconut milk is just landing on the rice; a tiny old brass spoon rests on the marble beside the bowl; a whole uncut golden mango cheek on a tiny wooden cutting board is softly blurred in the background"
+  },
+  {
+   "id": "b_mango",
+   "aspect": "9:16",
+   "size": "1080x1920",
+   "use": "clip B first frame: scoring the mango cheek",
+   "prompt": "A tiny wooden cutting board on the marble table with one ripe golden mango cheek, skin side down; her fingertips hold a tiny sharp knife whose tip is drawing through the juicy golden flesh, two clean parallel scored lines already cut, glistening juice on the cut edges; the tiny porcelain bowl of sticky rice is softly blurred behind, and no other mango anywhere"
+  },
+  {
+   "id": "c_plate",
+   "aspect": "9:16",
+   "size": "1080x1920",
+   "use": "clip C first frame: rice mound set on the leaf, then the mango laid beside it",
+   "prompt": "A tiny round woven bamboo tray lined with a glossy green banana leaf in the centre of the marble table, still empty; her hand tips a tiny old brass spoon and a neat mound of glossy coconut-soaked sticky rice is just sliding off it onto the right half of the leaf; the golden mango cheek, scored into a hedgehog of neat cubes, waits on the tiny wooden cutting board softly blurred beside the tray"
+  },
+  {
+   "id": "d_cream",
+   "aspect": "9:16",
+   "size": "1080x1920",
+   "use": "clip D first frame: coconut cream over the rice, then mung beans sprinkled",
+   "prompt": "The same tiny round woven bamboo tray lined with banana leaf now holds the hedgehog-cut golden mango cheek on the left half and the neat mound of glossy sticky rice on the right half, side by side; her hand tips the tiny white enamel jug with a thin blue rim and a thick glossy ribbon of white coconut cream is just landing on top of the rice mound; a tiny blue-and-white porcelain dish of crispy toasted yellow mung beans stands softly blurred beside the tray"
+  }
+ ]
+}

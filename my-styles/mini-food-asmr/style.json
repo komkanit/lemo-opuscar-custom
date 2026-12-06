@@ -1,0 +1,14 @@
+{
+  "slug": "mini-food-asmr",
+  "en": "Mini Food ASMR",
+  "cn": "微缩美食 ASMR",
+  "th": "อาหารจิ๋ว ASMR",
+  "based_on": "manga-panels",
+  "borrows": ["tilt-shift"],
+  "size": "1080x1920",
+  "needs": ["image-generation", "video-generation"],
+  "library_version": "e6ab884",
+  "created": "2026-12-06",
+  "line": "A tiny Thai drink or dessert made by a real hand with miniature tools, as an 8-second macro reel: four Flow clips, seven hard-cut beats, one long satisfying beat, crisp ASMR, no music, no text; the set is a preset you pick per film.",
+  "line_cn": "一只真手用微缩工具做一杯泰式饮品或一份甜点，8 秒微距短片：四段 Flow 片段、七个硬切节拍、一个长节拍，清脆 ASMR，无音乐无文字；场景按片选用预设。"
+}
