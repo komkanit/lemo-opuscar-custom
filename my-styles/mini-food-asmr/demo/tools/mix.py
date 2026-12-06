@@ -7,7 +7,7 @@ import soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__))
 FILM = os.path.dirname(HERE)
 LIB = os.environ.get('LIB') or 'D:/lemo-opuscar-custom/lemo-opuscar-custom'
-OUT = os.environ.get('OUT') or os.path.join(os.path.dirname(FILM), 'build')
+OUT = os.environ.get('OUT') or os.path.join(FILM, 'build')  # build.sh sets OUT; in a film project: FILM/build
 sys.path.insert(0, LIB)
 from core.audio.sfx import SR, compress, limit
 

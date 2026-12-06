@@ -5,7 +5,7 @@ import json, os, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FILM = os.path.dirname(HERE)
-OUT = os.environ.get('OUT') or os.path.join(os.path.dirname(FILM), 'build')
+OUT = os.environ.get('OUT') or os.path.join(FILM, 'build')  # build.sh sets OUT; in a film project: FILM/build
 os.makedirs(OUT, exist_ok=True)
 FPS = 24
 

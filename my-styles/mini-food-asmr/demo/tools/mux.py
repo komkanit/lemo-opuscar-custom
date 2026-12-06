@@ -4,7 +4,7 @@ gain up, then a fast limiter, then measure again and trim the gain."""
 import os, re, subprocess
 
 FILM = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-B = os.environ.get('OUT') or os.path.join(os.path.dirname(FILM), 'build')
+B = os.environ.get('OUT') or os.path.join(FILM, 'build')  # build.sh sets OUT; in a film project: FILM/build
 wav = os.path.join(B, 'mix.wav')
 
 

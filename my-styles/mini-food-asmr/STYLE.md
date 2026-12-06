@@ -98,7 +98,8 @@ Neutral-warm grade. **Match clips only by their hero colour** (rule): if Veo dri
 - **The hand comes back at the end of a clip**: pick the out-point before it.
 - **Flow UI**: the "What's new" dialog (page through with the arrow, then Get started); close the Agent panel and switch the composer's agent toggle off; the upload file input isn't in the page: patch `HTMLInputElement.prototype.click`/`showPicker` to catch it, attach it to the body with an `aria-label`, then upload; the frame picker's list reorders by recent use (check the preview before Add to prompt). The "Rights to use this image" dialog: ask the user once per account before clicking I agree. Downloads are named after Veo's clip title: match by order and time.
 - **1080p** is locked on free accounts (Upgrade): 720p only there.
-- **ElevenLabs takes**: knife and garnish sounds come back sparse or quiet; check, rebuild from hits (§7).
+- **ElevenLabs takes**: knife and garnish sounds come back sparse or quiet; check, rebuild from hits (§7). Add *starting immediately* to short takes, and for drops ask for *each a clear soft wet plop*.
+- **Dessert ending without a freeze**: when the clip keeps running after the hand leaves (khanom krok), use the real frames for the hold instead of a frozen one.
 
 ## 10. Engine
 
@@ -106,7 +107,7 @@ Neutral-warm grade. **Match clips only by their hero colour** (rule): if Veo dri
 - `demo/tools/mix.py`: `sfx()` levels each take by loudness, `put()` places it (`onset`/`peak`), compress + limit; writes `$OUT/mix.wav`.
 - `demo/tools/mux.py`: gain + limiter to −14 LUFS → `$OUT/test.mp4`.
 - `demo/tools/sfx_eleven.py`: the `SOUNDS` dict → `sfx/*.mp3` (skips existing).
-- `demo/build.sh`: cut → mix → mux. Stills via `$LIB/core/assets/chatgpt_images.py`; image-generation technique from `$LIB/styles/manga-panels/STYLE.md`.
+- `demo/build.sh`: cut → mix → mux (it sets `OUT`). For a new film, copy `demo/tools/` into the project: without `OUT` the tools write to the project's `build/`. Stills via `$LIB/core/assets/chatgpt_images.py`; image-generation technique from `$LIB/styles/manga-panels/STYLE.md`.
 
 ## 11. Variation space
 
@@ -118,6 +119,7 @@ Free in every film: the drink or dessert (Thai and others), its steps, which bea
 |---|---|---|---|---|
 | Window light | pale ash wood, linen runner edge | a window with sheer curtain light, a small potted plant | pale wood, white, cream | มัทฉะลาเต้จิ๋ว (films/mini-matcha) |
 | Modern Thai dessert café | pale light-oak café table | warm white walls, oak shelves, a glass counter of pastel Thai desserts, a rattan pendant lamp, a window and plant | light oak, warm white, muted pastels | ชาไทยจิ๋ว (films/mini-thai-tea) |
+| Thai market stall | old weathered wooden stall counter | terracotta clay pots, little blue-and-white bowls of toppings, banana leaves, a bamboo basket, a market street in morning sun | weathered wood, terracotta, cream | ขนมครกจิ๋ว (films/mini-khanom-krok) |
 | Old Thai-Chinese coffee shop (kopi tiam) | round white marble table with a dark carved wooden edge | teak plank walls with B&W family photos, a glass cabinet of enamel tiffins, a red paper lantern, a ceiling fan, wooden stools, an open shopfront | white marble, teak brown, porcelain blue, lantern red far behind | ข้าวเหนียวมะม่วงจิ๋ว (films/mini-mango-sticky-rice) |
 
 The set's props follow it (kopi tiam: blue-and-white dragon porcelain, blue-rim enamelware, brass spoons). A series can keep one set.
