@@ -63,6 +63,7 @@ Neutral-warm grade. **Match clips only by their hero colour** (rule): if Veo dri
 - **Drink ending**: the stir is under 1 s and cut while the milk still breaks into streaks, never after it has blended (the user: "นมยังไม่ผสมเป็นเนื้อเดียว… ตัดจบเลย").
 - **Dessert ending**: a quick garnish (≈0.35 s), then the hand's exit sped up ×3, then the clean last frame of the clip held ≈0.6 s with **no hand in frame** (the user: "จบแบบเป็นอาหารอย่างเดียว ไม่ต้องมีมือ รีบโรยรีบออก"). Check the held frame's edges for a fingertip.
 - Motion inside a clip is Veo's own, at normal speed; only the exit may be sped up.
+- **Repeated-action beat** (khanom krok, the user's choice): when the long beat is a repeated action (prying cups, scooping, cracking), it becomes **a burst of 4 quick hits, ≈0.35 s each (≈1.4 s)**, one ASMR hit per piece on the visible contact, not one slow 2.2-s take (the user: "แคะ 4 หลุม… หลุมละ 0.35 วิ"; 0.25 s was too fast). Veo won't do four quick actions in one clip: cut each piece from a separate moment (even a second clip, or a mirrored `hflip` piece for a fourth cup), and cut a single hit for each from one sound take.
 
 ## 6. Camera grammar
 

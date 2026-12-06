@@ -17,3 +17,4 @@ Made from a blank page over three films (มัทฉะลาเต้จิ๋
 | §6 Camera | panel framing | extreme macro ~25°, locked, held crops, a hard cut per beat | the matcha reference's grammar |
 | §7 Sound | — | one ElevenLabs effect per beat, no music, no voice | the user: no music, crisp ASMR |
 | §11 Set | — | a preset per film (window light, modern Thai dessert café, kopi tiam, or new) | the user asked that the set stay changeable |
+| §5 Repeated action | — | a burst of 4 quick pieces ≈0.35 s each, one hit per piece | the user on ขนมครก: "แคะ 4 หลุม… หลุมละ 0.35 วิ" |
