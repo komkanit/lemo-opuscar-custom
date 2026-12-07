@@ -78,6 +78,7 @@ Not a slideshow of pretty AI pictures with timestamps (no spine, no person), not
 ## 7. Sound palette
 
 - **The voice leads**: one first-person voice (ElevenLabs, the user's choice per series), casual, present tense; at least 6 dB above everything else on every line (`tools/mix.py` prints it per line). Music ducks about 60 % and room tone 40 % under the voice.
+- **Pace** (rule, the user, 2026-12-03): brisk. Short lines, no "…" pause in the middle of a line, few fillers, "!" where it has energy; Thai eleven_v4 has no speed setting, so `tools/speed_voice.py` speeds the voice ×1.1 (pitch kept) from `voice/raw-th` into `voice/out-th`; gaps between shots about 0.15 s before and 0.2–0.3 s after a line (longer only for a silent beat or a sticker's read time). A 10-shot film lands around 50–60 s.
 - **Score**: a light hand-percussion groove of the place (for Egypt: darbuka doom-tak, shaker, a harp ostinato in D Hijaz, pizzicato bass) under the day; silence on the shock; a lone instrument for the aftermath; quiet for dusk and night; a bell swell (hand chimes) on every fact from the future; under the end card, the closing chord and the groove once more, softly.
 - **Room tone per shot**: wind, ovens and crackle, a work site with knocks, crickets, an old projector's hum and crackle for the archive.
 - **Effects on the picture's events**: a whoosh into every cut, a pop for every sticker, a whoosh and thump for a punch-in, a deep thump, rumble and stone clack on the shock, a reversed whoosh and torn noise on the future glitch.
