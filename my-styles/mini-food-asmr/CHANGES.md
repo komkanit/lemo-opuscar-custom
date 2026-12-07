@@ -18,3 +18,5 @@ Made from a blank page over three films (มัทฉะลาเต้จิ๋
 | §7 Sound | — | one ElevenLabs effect per beat, no music, no voice | the user: no music, crisp ASMR |
 | §11 Set | — | a preset per film (window light, modern Thai dessert café, kopi tiam, or new) | the user asked that the set stay changeable |
 | §5 Repeated action | — | a burst of 4 quick pieces ≈0.35 s each, one hit per piece | the user on ขนมครก: "แคะ 4 หลุม… หลุมละ 0.35 วิ" |
+| §5 Hot cooked dish | drink/dessert beat map for everything | the pan is the hero: ~6 of 8 beats in the wok, sauce hit = money shot, toss = long beat, plating ≤1 s | the user on ผัดไทย v1: "ความน่ากินจะอยู่ที่ตอนผัดๆๆๆ… ตอนจัดจานเป็นส่วนเสริมเฉยๆ" |
+| §7 Hot pan sound | quiet sizzle bed, one take per beat | loud continuous sizzle that swells on each hit, scrapes synced to strokes; with Dreamina clips use Seedance's own audio | the user: shrimp and toss sounds "ไม่ค่อยตรง"; on v2 chose Seedance audio over ElevenLabs |
